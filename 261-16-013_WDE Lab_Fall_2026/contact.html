@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sundarban Trails | Contact & FAQ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="glass-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Sundarban<span>Trails</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+            <nav id="mainNav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section-space">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> &rsaquo; <span>Contact &amp; FAQ</span>
+        </nav>
+
+        <div class="two-col-grid">
+            <section class="glass-panel">
+                <h1>Send Us a Message</h1>
+                <p>Have questions about custom group tours or seasonal schedules? Write to us.</p>
+
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="contactName">Your Name *</label>
+                        <input type="text" id="contactName" required placeholder="Enter your full name">
+                        <small class="error-msg" id="cNameError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address *</label>
+                        <input type="email" id="contactEmail" required placeholder="you@example.com">
+                        <small class="error-msg" id="cEmailError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject">Subject *</label>
+                        <input type="text" id="contactSubject" required placeholder="e.g. Corporate Tour Inquiry">
+                        <small class="error-msg" id="cSubjectError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" rows="4" required placeholder="Write your inquiry here..."></textarea>
+                        <small class="error-msg" id="cMessageError"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="contactSuccess" class="success-banner hidden" role="status"></div>
+                </form>
+            </section>
+
+            <section class="glass-panel">
+                <h2>Dhaka Office &amp; FAQ</h2>
+                <div class="glass-subcard office-card">
+                    <p><strong>Address:</strong> House 14, Road 7, Dhanmondi, Dhaka 1205</p>
+                    <p><strong>Hours:</strong> Saturday &ndash; Thursday, 10:00 AM &ndash; 7:00 PM</p>
+                    <p><strong>Hotline:</strong> +880 1711-000000</p>
+                </div>
+
+                <h3>Frequently Asked Questions</h3>
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header" type="button" aria-expanded="false">
+              <span>How does the 10% group discount work?</span>
+              <span class="acc-icon">+</span>
+            </button>
+                        <div class="accordion-body">
+                            <p>Whenever you book for 5 or more travellers in a single reservation, our booking calculator automatically deducts 10% from your total package and add-on cost.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header" type="button" aria-expanded="false">
+              <span>Are forest permissions included in the Sundarbans package?</span>
+              <span class="acc-icon">+</span>
+            </button>
+                        <div class="accordion-body">
+                            <p>Yes, all Forest Department entry permits, revenue fees, and armed forest guard arrangements are included in the listed package price.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header" type="button" aria-expanded="false">
+              <span>Can I reschedule my tour after booking?</span>
+              <span class="acc-icon">+</span>
+            </button>
+                        <div class="accordion-body">
+                            <p>You can reschedule free of charge up to 7 days prior to your departure date by contacting our Dhanmondi office.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Sundarban Trails</h3>
+                <p>House 14, Road 7, Dhanmondi, Dhaka 1205, Bangladesh.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages &amp; Pricing</a></li>
+                    <li><a href="booking.html">Book a Trip</a></li>
+                    <li><a href="contact.html">FAQ &amp; Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Info</h4>
+                <p>Phone: +880 1711-000000</p>
+                <p>Email: info@sundarbantrails.com</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Sundarban Trails. All rights reserved.</p>
+    </footer>
+
+    <button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top">&#8679;</button>
+    <script src="app.js"></script>
+</body>
+
+</html>

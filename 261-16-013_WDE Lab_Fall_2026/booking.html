@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sundarban Trails | Book a Tour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="glass-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Sundarban<span>Trails</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+            <nav id="mainNav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="booking.html" class="active">Booking</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section-space">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> &rsaquo; <span>Booking</span>
+        </nav>
+
+        <div class="booking-grid">
+            <section class="glass-panel">
+                <h1>Book Your Tour</h1>
+                <p>Fill out your trip details below. Our team will confirm availability within 2 hours.</p>
+
+                <form id="bookingForm" novalidate>
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="e.g. Ayesha Rahman" required>
+                        <small class="error-msg" id="nameError"></small>
+                    </div>
+
+                    <div class="two-col-grid">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="ayesha@example.com" required>
+                            <small class="error-msg" id="emailError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+880 17XXXXXXXX" required>
+                            <small class="error-msg" id="phoneError"></small>
+                        </div>
+                    </div>
+
+                    <div class="two-col-grid">
+                        <div class="form-group">
+                            <label for="travelDate">Travel Date *</label>
+                            <input type="date" id="travelDate" name="travelDate" required>
+                            <small class="error-msg" id="dateError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers *</label>
+                            <input type="number" id="travelers" name="travelers" min="1" max="30" value="1" required>
+                            <small class="error-msg" id="travelerError"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination">Select Destination Package *</label>
+                        <select id="destination" name="destination">
+              <option value="6500">Sylhet &amp; Srimangal (BDT 6,500 / person)</option>
+              <option value="7500">Cox's Bazar Retreat (BDT 7,500 / person)</option>
+              <option value="8500">Bandarban Cloud Trail (BDT 8,500 / person)</option>
+              <option value="11500">Sundarbans Cruise (BDT 11,500 / person)</option>
+            </select>
+                    </div>
+
+                    <fieldset class="form-group">
+                        <legend>Tour Type *</legend>
+                        <div class="inline-options">
+                            <label class="pill-option"><input type="radio" name="tourType" value="group" checked> Group Tour</label>
+                            <label class="pill-option"><input type="radio" name="tourType" value="private"> Private Family Tour</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-group">
+                        <legend>Optional Add-ons (Per Person)</legend>
+                        <div class="inline-options">
+                            <label class="pill-option"><input type="checkbox" class="addon-check" value="1500"> Premium Hotel Upgrade (+BDT 1,500)</label>
+                            <label class="pill-option"><input type="checkbox" class="addon-check" value="1000"> Dedicated Photographer/Guide (+BDT 1,000)</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="notes">Special Notes or Dietary Requests</label>
+                        <textarea id="notes" name="notes" rows="3" placeholder="Mention pickup point in Dhaka or meal preferences..."></textarea>
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="submit" class="btn btn-primary">Confirm Booking Request</button>
+                        <button type="reset" class="btn btn-outline" id="resetBookingBtn">Reset Form</button>
+                    </div>
+
+                    <div id="bookingSuccess" class="success-banner hidden" role="status"></div>
+                </form>
+            </section>
+
+            <aside class="glass-panel estimator-box" aria-label="Live Booking Cost Estimator">
+                <h2>Live Cost Estimate</h2>
+                <p class="muted">Updates automatically as you adjust travelers or add-ons.</p>
+                <div class="estimate-row">
+                    <span>Base Package x Travelers:</span>
+                    <strong id="baseCost">BDT 6,500</strong>
+                </div>
+                <div class="estimate-row">
+                    <span>Add-ons Total:</span>
+                    <strong id="addonCost">BDT 0</strong>
+                </div>
+                <div class="estimate-row">
+                    <span>Subtotal:</span>
+                    <strong id="subTotal">BDT 6,500</strong>
+                </div>
+                <div class="estimate-row discount-text">
+                    <span>Group Discount (10% for 5+):</span>
+                    <strong id="discountAmount">- BDT 0</strong>
+                </div>
+                <hr>
+                <div class="estimate-row total-row">
+                    <span>Final Payable:</span>
+                    <strong id="finalTotal">BDT 6,500</strong>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Sundarban Trails</h3>
+                <p>House 14, Road 7, Dhanmondi, Dhaka 1205, Bangladesh.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages &amp; Pricing</a></li>
+                    <li><a href="booking.html">Book a Trip</a></li>
+                    <li><a href="contact.html">FAQ &amp; Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Info</h4>
+                <p>Phone: +880 1711-000000</p>
+                <p>Email: info@sundarbantrails.com</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Sundarban Trails. All rights reserved.</p>
+    </footer>
+
+    <button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top">&#8679;</button>
+    <script src="app.js"></script>
+</body>
+
+</html>

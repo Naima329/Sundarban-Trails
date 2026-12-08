@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sundarban Trails | Destinations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="glass-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Sundarban<span>Trails</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+            <nav id="mainNav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="destinations.html" class="active">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section-space">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> &rsaquo; <span>Destinations</span>
+        </nav>
+
+        <section class="glass-panel filter-bar" aria-label="Filter Destinations">
+            <div>
+                <h1>Explore Destinations</h1>
+                <p>Filter tours dynamically by region and maximum budget per person.</p>
+            </div>
+            <div class="filter-controls">
+                <div class="control-group">
+                    <label for="regionFilter">Region</label>
+                    <select id="regionFilter">
+            <option value="all">All Regions</option>
+            <option value="khulna">Khulna (Sundarbans)</option>
+            <option value="chattogram">Chattogram (Cox's Bazar)</option>
+            <option value="sylhet">Sylhet</option>
+            <option value="hilltracts">Chittagong Hill Tracts</option>
+          </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="typeFilter">Tour Type</label>
+                    <select id="typeFilter">
+            <option value="all">All Types</option>
+            <option value="wildlife">Wildlife &amp; Cruise</option>
+            <option value="beach">Beach &amp; Relax</option>
+            <option value="nature">Nature &amp; Tea</option>
+            <option value="adventure">Hill Adventure</option>
+          </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="priceRange">Max Price: <strong id="priceValue">BDT 15,000</strong></label>
+                    <input type="range" id="priceRange" min="5000" max="15000" step="500" value="15000">
+                </div>
+            </div>
+        </section>
+
+        <section class="cards-grid section-space" id="destinationGrid">
+            <article class="glass-card dest-card" data-region="khulna" data-type="wildlife" data-price="11500">
+                <img src="images/sundarbans.jpg" alt="Sundarbans mangrove forest river">
+                <div class="card-body">
+                    <span class="badge">Khulna &bull; Wildlife</span>
+                    <h2>Sundarbans Cruise</h2>
+                    <p>3 Days / 2 Nights houseboat safari through Kotka, Kochikhali, and Karamjal.</p>
+                    <div class="card-footer">
+                        <strong>BDT 11,500</strong>
+                        <a href="destination-detail.html?place=sundarbans" class="btn btn-primary">View Itinerary</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="glass-card dest-card" data-region="chattogram" data-type="beach" data-price="7500">
+                <img src="images/coxsbazar.jpg" alt="Cox's Bazar sandy coastline">
+                <div class="card-body">
+                    <span class="badge">Chattogram &bull; Beach</span>
+                    <h2>Cox's Bazar Retreat</h2>
+                    <p>3 Days / 2 Nights beachfront stay with Inani Beach and Himchari sunset drive.</p>
+                    <div class="card-footer">
+                        <strong>BDT 7,500</strong>
+                        <a href="destination-detail.html?place=coxsbazar" class="btn btn-primary">View Itinerary</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="glass-card dest-card" data-region="sylhet" data-type="nature" data-price="6500">
+                <img src="images/sylhet.jpg" alt="Sylhet green tea estate hills">
+                <div class="card-body">
+                    <span class="badge">Sylhet &bull; Nature</span>
+                    <h2>Sylhet &amp; Srimangal</h2>
+                    <p>2 Days / 1 Night exploring Lawachara Forest, Ratargul Swamp, and tea gardens.</p>
+                    <div class="card-footer">
+                        <strong>BDT 6,500</strong>
+                        <a href="destination-detail.html?place=sylhet" class="btn btn-primary">View Itinerary</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="glass-card dest-card" data-region="hilltracts" data-type="adventure" data-price="8500">
+                <img src="images/bandarban.jpg" alt="Bandarban misty mountain peaks">
+                <div class="card-body">
+                    <span class="badge">Hill Tracts &bull; Adventure</span>
+                    <h2>Bandarban Cloud Trail</h2>
+                    <p>3 Days / 2 Nights trek to Nilgiri, Boga Lake, and Chimbuk Peak.</p>
+                    <div class="card-footer">
+                        <strong>BDT 8,500</strong>
+                        <a href="destination-detail.html?place=bandarban" class="btn btn-primary">View Itinerary</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <p id="noResultsMsg" class="glass-panel hidden">No destinations match your selected filter criteria. Try increasing the max price or selecting All Regions.</p>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Sundarban Trails</h3>
+                <p>House 14, Road 7, Dhanmondi, Dhaka 1205, Bangladesh.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages &amp; Pricing</a></li>
+                    <li><a href="booking.html">Book a Trip</a></li>
+                    <li><a href="contact.html">FAQ &amp; Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Info</h4>
+                <p>Phone: +880 1711-000000</p>
+                <p>Email: info@sundarbantrails.com</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Sundarban Trails. All rights reserved.</p>
+    </footer>
+
+    <button id="scrollTopBtn" class="scroll-top" aria-label="Scroll to top">&#8679;</button>
+    <script src="app.js"></script>
+</body>
+
+</html>
